@@ -1,0 +1,459 @@
+[gd_scene format=3 uid="uid://c88xar2ifhgqm"]
+
+[ext_resource type="Script" uid="uid://vxfc6m6hbb5k" path="res://Scripts/Video/video_stream_player.gd" id="1_5vw27"]
+[ext_resource type="FontFile" uid="uid://c4e12a3ex4gel" path="res://Fonts/Font Awesome 7 Free-Solid-900.otf" id="2_5vw27"]
+[ext_resource type="Script" uid="uid://8o1jg0djbcv7" path="res://Scripts/UI/pause.gd" id="3_dg77c"]
+[ext_resource type="Script" uid="uid://bj3eywe2q66t" path="res://Scripts/UI/Settings/settings.gd" id="3_kek77"]
+[ext_resource type="Theme" uid="uid://uvgppbnxxndj" path="res://Assets/DefaultTheme.tres" id="4_1bvp3"]
+[ext_resource type="Script" uid="uid://ker5u0ftln8c" path="res://Scripts/UI/Settings/About/about_slide_in.gd" id="4_4c57u"]
+[ext_resource type="FontFile" uid="uid://d4acu1gwwvvrb" path="res://Fonts/Font Awesome 7 Brands-Regular-400.otf" id="5_5vw27"]
+[ext_resource type="Script" uid="uid://b3qwbmfebnk6b" path="res://Scripts/UI/Settings/About/github.gd" id="6_efxa6"]
+[ext_resource type="Script" uid="uid://b27u30nuay2qv" path="res://Scripts/UI/Settings/mute.gd" id="8_efxa6"]
+[ext_resource type="Script" uid="uid://c6erlwvxj775r" path="res://Scripts/UI/Settings/toggle_about.gd" id="8_kek77"]
+[ext_resource type="Script" uid="uid://d733x4ysl60v" path="res://Scripts/UI/Settings/settings_panel_slide_in.gd" id="9_4c57u"]
+[ext_resource type="Script" uid="uid://cjs6n3blppojy" path="res://Scripts/UI/Settings/easter_egg.gd" id="9_efxa6"]
+
+[sub_resource type="VideoStreamTheora" id="VideoStreamTheora_ig7tw"]
+file = "res://Assets/Naiwa.ogv"
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0xm2m"]
+bg_color = Color(0.84705883, 0.87058824, 0.9137255, 1)
+corner_radius_top_left = 25
+corner_radius_top_right = 25
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7mycd"]
+bg_color = Color(0.3118402, 0.34658766, 0.4159922, 1)
+corner_radius_top_left = 25
+corner_radius_top_right = 25
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_272bh"]
+bg_color = Color(0.5378912, 0.59548235, 0.7020607, 1)
+corner_radius_top_left = 25
+corner_radius_top_right = 25
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ig7tw"]
+bg_color = Color(0.84705883, 0.87058824, 0.9137255, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1bvp3"]
+bg_color = Color(0.3118402, 0.34658766, 0.4159922, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_lquwl"]
+bg_color = Color(0.5378912, 0.59548235, 0.7020607, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ycdy4"]
+bg_color = Color(0.78039217, 0.8156863, 0.8745098, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_h2yge"]
+bg_color = Color(0.84705883, 0.87058824, 0.9137255, 1)
+corner_radius_bottom_right = 25
+corner_radius_bottom_left = 25
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5vw27"]
+bg_color = Color(0.3118402, 0.34658766, 0.4159922, 1)
+corner_radius_bottom_right = 25
+corner_radius_bottom_left = 25
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kek77"]
+bg_color = Color(0.5378912, 0.59548235, 0.7020607, 1)
+corner_radius_bottom_right = 25
+corner_radius_bottom_left = 25
+
+[sub_resource type="Animation" id="Animation_7mycd"]
+length = 0.001
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("AboutBackground:position:x")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(208, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/1/type = "bezier"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("AboutBackground:position:y")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(0, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/2/type = "bezier"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath(".:position:x")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(0, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/3/type = "bezier"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath(".:position:y")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(0, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+
+[sub_resource type="Animation" id="Animation_272bh"]
+resource_name = "slide_in"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position:x")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"update": 1,
+"values": []
+}
+tracks/1/type = "bezier"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:position:x")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"handle_modes": PackedInt32Array(0, 2),
+"points": PackedFloat32Array(0, -0.25, 0, 0.76666665, 0.046875, -592, -0.72281647, 4.2695313, 0, 0),
+"times": PackedFloat32Array(0, 1)
+}
+tracks/2/type = "bezier"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath(".:position:y")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"handle_modes": PackedInt32Array(0, 2),
+"points": PackedFloat32Array(0, -0.25, 0, 0.25, 0, 0, -0.16666667, 0, 0, 0),
+"times": PackedFloat32Array(0, 1)
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_5vw27"]
+_data = {
+&"RESET": SubResource("Animation_7mycd"),
+&"slide_in": SubResource("Animation_272bh")
+}
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_efxa6"]
+bg_color = Color(0.7639887, 0.799607, 0.8642723, 1)
+corner_radius_top_left = 25
+corner_radius_top_right = 25
+corner_radius_bottom_right = 25
+corner_radius_bottom_left = 25
+shadow_color = Color(0.7058824, 0.7490196, 0.827451, 0.3254902)
+shadow_size = 32
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dg77c"]
+bg_color = Color(0.7910502, 0.8194877, 0.88226295, 1)
+corner_radius_top_left = 25
+corner_radius_top_right = 25
+corner_radius_bottom_right = 25
+corner_radius_bottom_left = 25
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4c57u"]
+bg_color = Color(0.7050624, 0.7479831, 0.8269327, 1)
+corner_radius_top_left = 25
+corner_radius_bottom_left = 25
+shadow_color = Color(0.7058824, 0.7490196, 0.827451, 0.3254902)
+shadow_size = 32
+
+[sub_resource type="Animation" id="Animation_1bvp3"]
+length = 0.001
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position:x")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(944, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+
+[sub_resource type="Animation" id="Animation_lquwl"]
+resource_name = "slide_in"
+length = 1.6666666
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position:x")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"update": 1,
+"values": []
+}
+tracks/1/type = "bezier"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:position:x")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"handle_modes": PackedInt32Array(2, 2),
+"points": PackedFloat32Array(1196.5781, -0.2314422, 0.4902074, 0.9, -1.90625, 939.599, -0.63363636, -1.0443115, 0, 0),
+"times": PackedFloat32Array(0, 1.000303)
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_7mycd"]
+_data = {
+&"RESET": SubResource("Animation_1bvp3"),
+&"slide_in": SubResource("Animation_lquwl")
+}
+
+[node name="Node2D" type="Node2D" unique_id=1351239236]
+
+[node name="Video" type="Control" parent="." unique_id=1736980410]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1152.0
+offset_bottom = 623.0
+
+[node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="Video" unique_id=72283723]
+layout_mode = 0
+offset_left = 339.0
+offset_right = 833.0
+offset_bottom = 665.0
+stream = SubResource("VideoStreamTheora_ig7tw")
+autoplay = true
+expand = true
+script = ExtResource("1_5vw27")
+
+[node name="Controls" type="Control" parent="." unique_id=1854649622]
+layout_mode = 3
+anchors_preset = 0
+offset_left = -447.0
+offset_right = -407.0
+offset_bottom = 40.0
+
+[node name="OpenSettings" type="Button" parent="Controls" unique_id=669183158]
+layout_mode = 0
+offset_left = 1433.0
+offset_top = 48.0
+offset_right = 1566.0
+offset_bottom = 125.0
+theme_override_fonts/font = ExtResource("2_5vw27")
+theme_override_font_sizes/font_size = 24
+text = "Gear"
+
+[node name="Play" type="Button" parent="Controls" unique_id=2024583826]
+layout_mode = 0
+offset_left = 1433.0
+offset_top = 208.0
+offset_right = 1566.0
+offset_bottom = 285.0
+theme_override_fonts/font = ExtResource("2_5vw27")
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_0xm2m")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_7mycd")
+theme_override_styles/hover = SubResource("StyleBoxFlat_272bh")
+text = "Play"
+
+[node name="Pause" type="Button" parent="Controls" unique_id=264008089]
+layout_mode = 0
+offset_left = 1433.0
+offset_top = 285.0
+offset_right = 1566.0
+offset_bottom = 362.0
+theme_override_fonts/font = ExtResource("2_5vw27")
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_ig7tw")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_1bvp3")
+theme_override_styles/hover = SubResource("StyleBoxFlat_lquwl")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_ycdy4")
+text = "Pause"
+script = ExtResource("3_dg77c")
+
+[node name="Replay" type="Button" parent="Controls" unique_id=924229998]
+layout_mode = 0
+offset_left = 1433.0
+offset_top = 362.0
+offset_right = 1566.0
+offset_bottom = 439.0
+theme_override_fonts/font = ExtResource("2_5vw27")
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_h2yge")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_5vw27")
+theme_override_styles/hover = SubResource("StyleBoxFlat_kek77")
+text = "arrow-rotate-right"
+
+[node name="Loop" type="Button" parent="Controls" unique_id=1994439314]
+layout_mode = 0
+offset_left = 1433.0
+offset_top = 541.0
+offset_right = 1566.0
+offset_bottom = 618.0
+theme_override_fonts/font = ExtResource("2_5vw27")
+theme_override_font_sizes/font_size = 24
+toggle_mode = true
+text = "Repeat"
+
+[node name="Settings" type="Control" parent="." unique_id=1139197340]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 944.0
+offset_right = 1152.0018
+offset_bottom = 648.0
+script = ExtResource("3_kek77")
+
+[node name="About" type="Control" parent="Settings" unique_id=493102927]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="AboutSlideIn" type="AnimationPlayer" parent="Settings/About" unique_id=1637874108]
+libraries/ = SubResource("AnimationLibrary_5vw27")
+script = ExtResource("4_4c57u")
+
+[node name="AboutBackground" type="Panel" parent="Settings/About" unique_id=1298898599]
+layout_mode = 0
+offset_left = 208.0
+offset_right = 632.0001
+offset_bottom = 648.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_efxa6")
+
+[node name="Title" type="RichTextLabel" parent="Settings/About" unique_id=1215175538]
+layout_mode = 0
+offset_left = 240.0
+offset_top = 40.0
+offset_right = 592.0
+offset_bottom = 144.0
+theme_override_font_sizes/bold_font_size = 60
+bbcode_enabled = true
+text = "[b] 奶蛙 [/b]
+    Powered by Godot"
+fit_content = true
+scroll_active = false
+
+[node name="InfoBackground" type="Panel" parent="Settings/About" unique_id=1905195474]
+layout_mode = 0
+offset_left = 240.0
+offset_top = 184.0
+offset_right = 568.0
+offset_bottom = 506.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_dg77c")
+
+[node name="Info" type="RichTextLabel" parent="Settings/About" unique_id=8169927]
+layout_mode = 0
+offset_left = 272.00006
+offset_top = 200.0
+offset_right = 604.00006
+offset_bottom = 488.0
+theme_override_font_sizes/normal_font_size = 20
+theme_override_font_sizes/bold_font_size = 23
+bbcode_enabled = true
+text = "[b]开发者[/b]
+Uoreino(u0-a138)
+
+[b]版本[/b]
+0.5.1
+
+[b]致谢[/b]
+Google, Adobe (NotoSans)
+FontAwasome (Icons)
+Godot (Engine)"
+fit_content = true
+
+[node name="Github" type="Button" parent="Settings/About" unique_id=1751384477]
+layout_mode = 0
+offset_left = 428.40137
+offset_top = 536.0
+offset_right = 572.40137
+offset_bottom = 613.0
+theme_override_fonts/font = ExtResource("5_5vw27")
+theme_override_font_sizes/font_size = 24
+text = "GitHub"
+script = ExtResource("6_efxa6")
+
+[node name="SettingsBackground" type="Panel" parent="Settings" unique_id=2116490730]
+layout_mode = 0
+offset_left = 3.5546875
+offset_right = 211.55469
+offset_bottom = 648.0
+theme = ExtResource("4_1bvp3")
+theme_override_styles/panel = SubResource("StyleBoxFlat_4c57u")
+
+[node name="Close" type="Button" parent="Settings" unique_id=416167041]
+layout_mode = 0
+offset_left = 42.0
+offset_top = 40.0
+offset_right = 175.0
+offset_bottom = 117.0
+theme_override_fonts/font = ExtResource("2_5vw27")
+theme_override_font_sizes/font_size = 24
+text = "Close"
+
+[node name="Mute" type="Button" parent="Settings" unique_id=1547032380]
+layout_mode = 0
+offset_left = 42.0
+offset_top = 144.0
+offset_right = 175.0
+offset_bottom = 221.0
+theme_override_fonts/font = ExtResource("2_5vw27")
+theme_override_font_sizes/font_size = 24
+toggle_mode = true
+text = "volume-mute"
+script = ExtResource("8_efxa6")
+
+[node name="ToggleAbout" type="Button" parent="Settings" unique_id=77745498]
+layout_mode = 0
+offset_left = 42.0
+offset_top = 256.0
+offset_right = 175.0
+offset_bottom = 333.0
+theme_override_fonts/font = ExtResource("2_5vw27")
+theme_override_font_sizes/font_size = 24
+toggle_mode = true
+text = "Info"
+script = ExtResource("8_kek77")
+
+[node name="EasterEgg" type="Button" parent="Settings" unique_id=390024657]
+layout_mode = 0
+offset_left = 42.0
+offset_top = 368.0
+offset_right = 175.0
+offset_bottom = 445.0
+theme_override_fonts/font = ExtResource("2_5vw27")
+theme_override_font_sizes/font_size = 24
+toggle_mode = true
+text = "ban"
+script = ExtResource("9_efxa6")
+
+[node name="SettingsPanelSlideIn" type="AnimationPlayer" parent="Settings" unique_id=1803884019]
+libraries/ = SubResource("AnimationLibrary_7mycd")
+script = ExtResource("9_4c57u")
+
+[connection signal="pressed" from="Controls/OpenSettings" to="Settings" method="_on_open_settings_pressed"]
+[connection signal="pressed" from="Controls/OpenSettings" to="Settings/SettingsPanelSlideIn" method="_on_open_settings_pressed"]
+[connection signal="pressed" from="Controls/Play" to="Video/VideoStreamPlayer" method="_on_play_pressed"]
+[connection signal="pressed" from="Controls/Pause" to="Video/VideoStreamPlayer" method="_on_pause_pressed"]
+[connection signal="pressed" from="Controls/Replay" to="Video/VideoStreamPlayer" method="_on_replay_pressed"]
+[connection signal="toggled" from="Controls/Loop" to="Video/VideoStreamPlayer" method="_on_loop_toggled"]
+[connection signal="pressed" from="Settings/About/Github" to="Settings/About/Github" method="_on_pressed"]
+[connection signal="pressed" from="Settings/Close" to="Settings/About/AboutSlideIn" method="_on_close_pressed"]
+[connection signal="pressed" from="Settings/Close" to="Settings/ToggleAbout" method="_on_close_pressed"]
+[connection signal="pressed" from="Settings/Close" to="Settings/SettingsPanelSlideIn" method="_on_close_pressed"]
+[connection signal="toggled" from="Settings/Mute" to="Video/VideoStreamPlayer" method="_on_mute_toggled"]
+[connection signal="toggled" from="Settings/ToggleAbout" to="Settings/About/AboutSlideIn" method="_on_toggle_about_toggled"]
+[connection signal="toggled" from="Settings/ToggleAbout" to="Settings/ToggleAbout" method="_on_toggled"]
+[connection signal="toggled" from="Settings/EasterEgg" to="Video/VideoStreamPlayer" method="_on_easter_egg_toggled"]
+[connection signal="toggled" from="Settings/EasterEgg" to="Controls/Pause" method="_on_easter_egg_toggled"]
+[connection signal="toggled" from="Settings/EasterEgg" to="Settings/Mute" method="_on_easter_egg_toggled"]
+[connection signal="toggled" from="Settings/EasterEgg" to="Settings/EasterEgg" method="_on_toggled"]

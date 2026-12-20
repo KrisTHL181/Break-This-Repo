@@ -1,0 +1,82 @@
+[gd_resource type="Theme" format=3 uid="uid://uvgppbnxxndj"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dg77c"]
+bg_color = Color(0.78039217, 0.8156863, 0.8745098, 1)
+corner_radius_top_left = 25
+corner_radius_top_right = 25
+corner_radius_bottom_right = 25
+corner_radius_bottom_left = 25
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_yfck3"]
+bg_color = Color(0.5378912, 0.59548235, 0.7020607, 1)
+corner_radius_top_left = 25
+corner_radius_top_right = 25
+corner_radius_bottom_right = 25
+corner_radius_bottom_left = 25
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1sibi"]
+bg_color = Color(0.84705883, 0.87058824, 0.9137255, 1)
+corner_radius_top_left = 25
+corner_radius_top_right = 25
+corner_radius_bottom_right = 25
+corner_radius_bottom_left = 25
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0xm2m"]
+bg_color = Color(0.3118402, 0.34658766, 0.4159922, 1)
+corner_radius_top_left = 25
+corner_radius_top_right = 25
+corner_radius_bottom_right = 25
+corner_radius_bottom_left = 25
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dgfsc"]
+bg_color = Color(0.7639887, 0.799607, 0.8642723, 1)
+corner_radius_top_left = 25
+corner_radius_top_right = 25
+corner_radius_bottom_right = 25
+corner_radius_bottom_left = 25
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_oeucq"]
+bg_color = Color(0.8509804, 0.87058824, 0.9137255, 0.79607844)
+corner_radius_top_left = 25
+corner_radius_top_right = 25
+corner_radius_bottom_right = 25
+corner_radius_bottom_left = 25
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hsqb2"]
+bg_color = Color(0.63056296, 0.6792622, 0.7716443, 1)
+corner_radius_top_left = 25
+corner_radius_top_right = 25
+corner_radius_bottom_right = 25
+corner_radius_bottom_left = 25
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hhyek"]
+bg_color = Color(0.6313726, 0.6784314, 0.77254903, 1)
+corner_radius_top_left = 25
+corner_radius_top_right = 25
+corner_radius_bottom_right = 25
+corner_radius_bottom_left = 25
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wycdt"]
+bg_color = Color(0.2930616, 0.3379823, 0.429243, 1)
+corner_radius_top_left = 25
+corner_radius_top_right = 25
+corner_radius_bottom_right = 25
+corner_radius_bottom_left = 25
+
+[resource]
+Button/colors/font_color = Color(0.18039216, 0.20392157, 0.2509804, 1)
+Button/colors/font_disabled_color = Color(0.43529412, 0.47058824, 0.5568628, 1)
+Button/font_sizes/font_size = 24
+Button/styles/disabled = SubResource("StyleBoxFlat_dg77c")
+Button/styles/focus = null
+Button/styles/hover = SubResource("StyleBoxFlat_yfck3")
+Button/styles/normal = SubResource("StyleBoxFlat_1sibi")
+Button/styles/pressed = SubResource("StyleBoxFlat_0xm2m")
+Label/colors/font_color = Color(0.18039216, 0.20392157, 0.2509804, 1)
+Panel/styles/panel = SubResource("StyleBoxFlat_dgfsc")
+RichTextLabel/colors/default_color = Color(0.18039216, 0.20392157, 0.2509804, 1)
+RichTextLabel/colors/selection_color = Color(0.5019608, 0.7372549, 0.73333335, 1)
+VScrollBar/styles/grabber = SubResource("StyleBoxFlat_oeucq")
+VScrollBar/styles/grabber_highlight = SubResource("StyleBoxFlat_hsqb2")
+VScrollBar/styles/grabber_pressed = SubResource("StyleBoxFlat_hhyek")
+VScrollBar/styles/scroll = SubResource("StyleBoxFlat_wycdt")

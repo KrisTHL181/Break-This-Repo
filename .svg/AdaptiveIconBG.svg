@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="80mm"
+   height="79.999992mm"
+   viewBox="0 0 80 79.999992"
+   version="1.1"
+   id="svg1"
+   xml:space="preserve"
+   sodipodi:docname="AdaptiveIconBG.svg"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   inkscape:export-filename="AdaptiveIconBG.png"
+   inkscape:export-xdpi="96"
+   inkscape:export-ydpi="96"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"><sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="1.3510288"
+     inkscape:cx="102.51447"
+     inkscape:cy="168.3902"
+     inkscape:window-width="1920"
+     inkscape:window-height="1041"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" /><defs
+     id="defs1" /><g
+     id="layer1"
+     transform="translate(-65,-108.5)"><path
+       style="fill:#ebf6a4;fill-opacity:1;stroke:none;stroke-width:0.865"
+       id="rect1"
+       width="80"
+       height="80"
+       x="65"
+       y="108.5"
+       d="m 75,108.5 h 60 c 5.54,0 10,4.46 10,10 v 60 c 0,5.54 -4.46,10 -10,10 H 75 c -5.54,0 -10,-4.46 -10,-10 v -60 c 0,-5.54 4.46,-10 10,-10 z"
+       ry="10" /></g></svg>

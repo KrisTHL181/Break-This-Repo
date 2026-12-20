@@ -1,0 +1,55 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="Naiwa"
+config/name_localized={
+"zh": "奶蛙"
+}
+config/description="Godot奶蛙。"
+config/version="0.5.1"
+run/main_scene="res://main.tscn"
+config/features=PackedStringArray("4.7", "Mobile")
+boot_splash/bg_color=Color(0.84705883, 0.87058824, 0.9137255, 1)
+boot_splash/stretch_mode=5
+boot_splash/image="uid://bf4vj7ac34sq1"
+config/icon="uid://bkmuhq0ocyjdd"
+boot_splash/minimum_display_time=500
+
+[display]
+
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/handheld/orientation=6
+window/vsync/vsync_mode=0
+
+[editor]
+
+movie_writer/movie_file="/home/user/Naiwa.avi"
+
+[gui]
+
+theme/custom="uid://uvgppbnxxndj"
+
+[internationalization]
+
+locale/locale_filter_mode=0
+
+[physics]
+
+3d/physics_engine="Jolt Physics"
+
+[rendering]
+
+rendering_device/driver.windows="d3d12"
+renderer/rendering_method="mobile"
+textures/vram_compression/import_etc2_astc=true
+environment/defaults/default_clear_color=Color(1, 1, 1, 1)
