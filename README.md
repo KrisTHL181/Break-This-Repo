@@ -463,7 +463,7 @@ https://airoj.cn
 https://zhiyuhub.top
 
 > 麻辣的個人主頁
-maola.dpdns.org
+https://maola.dpdns.org
 
 > AirOJ | 开放、和谐（？）、抽象、土豆、卡顿的 Online Judge 系统
 > 感谢 KrisTHL181 大哥提供的免费贡献 6 条
